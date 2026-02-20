@@ -1,0 +1,24 @@
+# Grocery Store Billing System
+# Accept price of 3 items, calculate total, apply discount if applicable
+
+# Taking input from user
+item1 = float(input("Enter price of item 1: "))
+item2 = float(input("Enter price of item 2: "))
+item3 = float(input("Enter price of item 3: "))
+
+# Calculating total
+total = item1 + item2 + item3
+
+# Applying discount
+discount = 0
+if total > 50:
+    discount = total * 0.10
+
+# Final amount
+final_amount = total - discount
+
+# Displaying result
+print("\n----- BILL SUMMARY -----")
+print(f"Original Total: $ {total:.2f}")
+print(f"Discount: $ {discount:.2f}")
+print(f"Final Payable Amount: $ {final_amount:.2f}")
